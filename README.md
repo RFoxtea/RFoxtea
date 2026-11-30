@@ -12,12 +12,15 @@ My question is whether it can't be used _against itself_ in a certain sense, or 
 The most obvious road for this is to build tools to power _human knowledge_ and _human creativity_.
 Everyone seems very entranced by _artificial knowledge_ and _artificial creativity_, but I'm puzzled how such a thing is helpful to people at all.
 
-Currently learning: Constantly learning small things. Mostly working on general artistic skills like drawing and photography.\
-I'm looking to collaborate on: Experimental tree-shaped hypertext stuff, small-web communities, media art projects more generally.\
-I'm looking for help with: Getting this treetext thing off the ground.\
-How to reach me: Issues on Github, [BlueSky](https://bsky.app/profile/resvos.bsky.social).\
-Pronouns: he/them/whatever. (I'm always wondering if I should be transgender, but nah, too complicated.)\
-Fun fact: There's nothing fun about facts.
+### Things Github recommends I write here
+
+**Currently learning:** Constantly learning small things. Mostly working on general artistic skills like drawing and writing.\
+**I'm looking to collaborate on:** Experimental tree-shaped hypertext stuff, small-web communities, media art projects more generally.\
+**I'm looking for help with:** Getting this treetext thing off the ground.\
+**How to reach me:** Issues on Github, [BlueSky](https://bsky.app/profile/resvos.bsky.social).\
+**Pronouns:** he/them/whatever. (I'm always wondering if I should be transgender, but nah, too complicated.)\
+**Fun fact:** There's nothing fun about facts.
+
 <!--
 **RFoxtea/RFoxtea** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
