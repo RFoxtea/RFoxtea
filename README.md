@@ -12,6 +12,8 @@ My question is whether it can't be used _against itself_ in a certain sense, or 
 The most obvious road for this is to build tools to power _human knowledge_ and _human creativity_.
 Everyone seems very entranced by _artificial knowledge_ and _artificial creativity_, but I'm puzzled how such a thing is helpful to people at all.
 
+This bio is reading like politically correct PR copy. Maybe I should add some swearwords and inflammatory political takes... Nah, I'll play it safe.
+
 ### Things Github recommends I write here
 
 **Currently learning:** Constantly learning small things. Mostly working on general artistic skills like drawing and writing.\
