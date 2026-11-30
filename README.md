@@ -4,7 +4,7 @@ I developed (vibecoded, frankly) **rvmark**: https://www.rvmark.net/. \
 It's meant to be an endlessly nested tree structure that can transclude ("embed") other people's websites.
 In effect, it's a statically-hosted federated social network.
 My dream is to have a text you can expand infinitely into different people's rambling worlds.\
-There's also an editor: https://editor.rvmark.net/. You can just generate a zip and drop its contents onto Neocities or GitHub pages.
+There's also an editor: https://editor.rvmark.net/. You can just generate a zip and drop its contents onto Neocities or GitHub Pages.
 
 AI is a very powerful tool and used for all sorts of damaging purposes right now.
 My question is whether it can't be used _against itself_ in a certain sense, or more aptly: _against what it naturally seems to lead to_.
