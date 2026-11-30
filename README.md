@@ -4,7 +4,7 @@ I'm a mature (born 1997) media arts student at KASK School of Arts Ghent trying 
 
 For this purpose I developed (vibecoded, frankly) **rvmark**: https://www.rvmark.net/. 
 It's meant to be an endlessly nested tree structure that can transclude ("embed") other people's websites.
-My dream is to have a text you can expand infinitely into different people's mad, rambling words.
+My dream is to have a text you can expand infinitely into different people's rambling words.
 There's also an editor: https://editor.rvmark.net/.
 
 AI is a very powerful tool and used for all sorts of damaging purposes right now.
