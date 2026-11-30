@@ -19,7 +19,6 @@ This bio is reading like politically correct PR copy. Maybe I should add some sw
 **I'm looking to collaborate on:** Experimental tree-shaped hypertext stuff, small-web communities, media art projects more generally.\
 **I'm looking for help with:** More people joining my federated network! (I know it's a selfish thing to ask, but yes, I'm a huge narcissist.)\
 **How to reach me:** Issues on Github, [BlueSky](https://bsky.app/profile/resvos.bsky.social).\
-**Pronouns:** he/them/whatever. (I'm always wondering if I should be transgender, but nah, too complicated.)\
 **Fun fact:** There's nothing fun about facts.
 
 <!--
