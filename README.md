@@ -1,8 +1,6 @@
 ## Github of Raf Vosté
 
-I'm a mature (born 1997) media arts student at KASK School of Arts Ghent trying to develop ways to maintain networks of human creative work in a time of feeds and AI-slop.
-
-For this purpose I developed (vibecoded, frankly) **rvmark**: https://www.rvmark.net/. \
+I developed (vibecoded, frankly) **rvmark**: https://www.rvmark.net/. \
 It's meant to be an endlessly nested tree structure that can transclude ("embed") other people's websites.
 In effect, it's a statically-hosted federated social network.
 My dream is to have a text you can expand infinitely into different people's rambling worlds.\
